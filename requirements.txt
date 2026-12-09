@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.7
+scipy>=1.10
+statsmodels>=0.14
+baostock>=0.9.4
+python-docx>=1.1
+python-pptx>=1.0
+openpyxl>=3.1
