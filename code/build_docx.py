@@ -31,12 +31,10 @@ TABLE_PT = 10.5
 H1_PT, H2_PT, H3_PT = 16, 14, 12
 
 MEMBERS = [
-    ("【组员1姓名】", "【学号1】"),
-    ("【组员2姓名】", "【学号2】"),
-    ("【组员3姓名】", "【学号3】"),
+    ("【姓名】", "【学号】"),
 ]
-GITHUB_URL = "【待填：GitHub 仓库链接】"
-XUEQIU_URL = "【待填：雪球模拟组合链接】"
+GITHUB_URL = "https://github.com/ozitao-quant/zq500_index_enhance"
+XUEQIU_URL = "https://xueqiu.com/P/ZH3693122"
 
 
 # ------------------------------------------------------------------ 基础设置
@@ -257,7 +255,8 @@ def build_cover(doc, K):
         ("策略名称", rc.STRATEGY),
     ]
     for i, (name, sid) in enumerate(MEMBERS, 1):
-        items.append((f"小组成员{i}", f"{name}    {sid}"))
+        label = "姓　　名" if len(MEMBERS) == 1 else f"小组成员{i}"
+        items.append((label, f"{name}    {sid}"))
     items += [
         ("指导教师", f"{rc.ADVISOR}（{rc.DEPT}）"),
         ("GitHub 仓库", GITHUB_URL),
